@@ -106,6 +106,7 @@ void loop() {
 
 
 ### RESULT
-<img width="1920" height="1080" alt="Screenshot 2026-12-17 205218" src="https://github.com/user-attachments/assets/8951f07e-f488-4d7c-b9ec-ef832bf9502a" />
+<img width="1920" height="1080" alt="Screenshot 2026-12-17 214506" src="https://github.com/user-attachments/assets/662e538f-ec87-44c0-9708-528245a80207" />
+
 
 The distance was successfully measured using the HC-SR04 ultrasonic sensor, and object detection was implemented using a threshold-based LED indication with ESP32.
