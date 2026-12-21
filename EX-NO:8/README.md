@@ -284,5 +284,7 @@ void loop()
 6. Suitable for IoT and industrial automation applications.
 
 **RESULT:**
+<img width="1920" height="1080" alt="Screenshot 2026-12-21 141622" src="https://github.com/user-attachments/assets/f2ba17c4-d3f1-43f8-9fd5-dd5069d6d136" />
+<img width="1920" height="1080" alt="Screenshot 2026-12-21 141631" src="https://github.com/user-attachments/assets/a6b092dc-4872-463a-a6d0-cab91622a74c" />
 
 Thus, MQTT broker configuration and publish/subscribe communication between the ESP32 microcontroller and MQTT client were studied. Temperature and humidity monitoring and remote LED control are demonstrated through software-based simulation.
